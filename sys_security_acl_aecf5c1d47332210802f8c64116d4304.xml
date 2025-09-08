@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2025-09-08 06:23:17">
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="u_task_table_assigned_to"/>
+<condition table="u_task_table_assigned_to"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Default access control on u_task_table_assigned_to</description>
+<local_or_existing>Local</local_or_existing>
+<name>u_task_table_assigned_to</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-04 06:16:44</sys_created_on>
+<sys_id>aecf5c1d47332210802f8c64116d4304</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>u_task_table_assigned_to</sys_name>
+<sys_package display_value="Global" source="global">global</sys_package>
+<sys_policy/>
+<sys_scope display_value="Global">global</sys_scope>
+<sys_update_name>sys_security_acl_aecf5c1d47332210802f8c64116d4304</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-04 06:16:44</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+</unload>
